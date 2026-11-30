@@ -2873,6 +2873,552 @@
     "source_file": "global/2026-11/2026-11-23-huggingface-robotrack_point_tracking_for_real_world_robotic_manipulation.yaml"
   },
   {
+    "id": "2026-11-23-openai-connected_intelligence_for_in_house_legal",
+    "date": "2026-11-23",
+    "title": "Connected intelligence for in-house legal",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-23-openai-connected_intelligence_for_in_house_legal.yaml"
+  },
+  {
+    "id": "2026-11-23-openai-openai_and_cisco_introduce_shirudo",
+    "date": "2026-11-23",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/introducing-shirudo"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-23-openai-openai_and_cisco_introduce_shirudo.yaml"
+  },
+  {
+    "id": "2026-11-23-openai-richpanel_helps_companies_automate_50_of_support_in_30_days",
+    "date": "2026-11-23",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-23-openai-richpanel_helps_companies_automate_50_of_support_in_30_days.yaml"
+  },
+  {
+    "id": "2026-11-24-aws_ai-aws_weekly_roundup_local_zone_in_bogot_30_minute_lambda_timeout_and_more",
+    "date": "2026-11-24",
+    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
+    "status": "completed",
+    "owner": "aws_ai",
+    "notes": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the limit doubled, and in the same week Lambda learned to run on GPUs and gave […]",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "aws_ai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "aws_ai source",
+        "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-aws_ai-aws_weekly_roundup_local_zone_in_bogot_30_minute_lambda_timeout_and_more.yaml"
+  },
+  {
+    "id": "2026-11-24-deepmind-from_spectrum_to_structure_identifying_molecules_with_mass_spec_skills_f",
+    "date": "2026-11-24",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-deepmind-from_spectrum_to_structure_identifying_molecules_with_mass_spec_skills_f.yaml"
+  },
+  {
+    "id": "2026-11-24-google_ai-how_gemini_is_changing_the_game_for_golden_state_s_organization_and_fans",
+    "date": "2026-11-24",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-google_ai-how_gemini_is_changing_the_game_for_golden_state_s_organization_and_fans.yaml"
+  },
+  {
+    "id": "2026-11-24-huggingface-microduck_obstacle_avoidance_a_sim2real_workflow_with_isaac_lab_and_newt",
+    "date": "2026-11-24",
+    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-huggingface-microduck_obstacle_avoidance_a_sim2real_workflow_with_isaac_lab_and_newt.yaml"
+  },
+  {
+    "id": "2026-11-24-openai-clay_helps_sales_teams_win_with_codex_and_chatgpt",
+    "date": "2026-11-24",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-openai-clay_helps_sales_teams_win_with_codex_and_chatgpt.yaml"
+  },
+  {
+    "id": "2026-11-24-openai-gpt_6_models_demonstrate_intrinsic_protein_design_capabilities",
+    "date": "2026-11-24",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-openai-gpt_6_models_demonstrate_intrinsic_protein_design_capabilities.yaml"
+  },
+  {
+    "id": "2026-11-24-openai-how_ifood_scales_coding_agents_across_15_000_repositories",
+    "date": "2026-11-24",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/ifood"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-openai-how_ifood_scales_coding_agents_across_15_000_repositories.yaml"
+  },
+  {
+    "id": "2026-11-24-openai-how_intentful_uses_dots_to_make_more_time_for_growth",
+    "date": "2026-11-24",
+    "title": "How Intentful uses dots to make more time for growth",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/intentful-dots"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-openai-how_intentful_uses_dots_to_make_more_time_for_growth.yaml"
+  },
+  {
+    "id": "2026-11-24-openai-searching_for_distant_planets_with_astra",
+    "date": "2026-11-24",
+    "title": "Searching for distant planets with Astra",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-24-openai-searching_for_distant_planets_with_astra.yaml"
+  },
+  {
+    "id": "2026-11-25-huggingface-an_indic_voice_agent_with_cuga",
+    "date": "2026-11-25",
+    "title": "An Indic Voice Agent with CUGA",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-25-huggingface-an_indic_voice_agent_with_cuga.yaml"
+  },
+  {
+    "id": "2026-11-25-huggingface-hill_climbing_inkling_2_mini_inference_on_one_rtx_pro_6000",
+    "date": "2026-11-25",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-25-huggingface-hill_climbing_inkling_2_mini_inference_on_one_rtx_pro_6000.yaml"
+  },
+  {
+    "id": "2026-11-25-huggingface-where_scientists_draw_the_line_on_ai_agents",
+    "date": "2026-11-25",
+    "title": "Where scientists draw the line on AI agents",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-25-huggingface-where_scientists_draw_the_line_on_ai_agents.yaml"
+  },
+  {
+    "id": "2026-11-26-huggingface-building_on_nemotron_3_5_parse_open_data_fine_tuning_and_faster_inferenc",
+    "date": "2026-11-26",
+    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-26-huggingface-building_on_nemotron_3_5_parse_open_data_fine_tuning_and_faster_inferenc.yaml"
+  },
+  {
+    "id": "2026-11-26-huggingface-introducing_the_llama_cpp_benchmark_dashboard_for_amd_ryzen_and_radeon",
+    "date": "2026-11-26",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-26-huggingface-introducing_the_llama_cpp_benchmark_dashboard_for_amd_ryzen_and_radeon.yaml"
+  },
+  {
+    "id": "2026-11-26-huggingface-swarms_flocks_gangs_how_to_build_train_and_evaluate_multi_agent_systems",
+    "date": "2026-11-26",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/training-swarms"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-26-huggingface-swarms_flocks_gangs_how_to_build_train_and_evaluate_multi_agent_systems.yaml"
+  },
+  {
+    "id": "2026-11-27-huggingface-taking_trainium3_to_the_track_generating_videos_with_ltx_2_5",
+    "date": "2026-11-27",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/video-trainium3"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-27-huggingface-taking_trainium3_to_the_track_generating_videos_with_ltx_2_5.yaml"
+  },
+  {
+    "id": "2026-11-30-google_ai-we_re_rolling_out_a_new_model_training_control_for_search_services_histo",
+    "date": "2026-11-30",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "google_ai",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-google_ai-we_re_rolling_out_a_new_model_training_control_for_search_services_histo.yaml"
+  },
+  {
+    "id": "2026-11-30-huggingface-autofa_towards_targeted_ai_improvement",
+    "date": "2026-11-30",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/nvidia/autofa"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-huggingface-autofa_towards_targeted_ai_improvement.yaml"
+  },
+  {
+    "id": "2026-11-30-huggingface-edge_ai_in_wonderland",
+    "date": "2026-11-30",
+    "title": "Edge AI in wonderland",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-huggingface-edge_ai_in_wonderland.yaml"
+  },
+  {
+    "id": "2026-11-30-huggingface-granite_docling_v2_compact_vision_language_models_for_end_to_end_documen",
+    "date": "2026-11-30",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "huggingface",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-huggingface-granite_docling_v2_compact_vision_language_models_for_end_to_end_documen.yaml"
+  },
+  {
+    "id": "2026-11-30-huggingface-introducing_olmicro_small_efficient_hybrid_models_built_in_the_open",
+    "date": "2026-11-30",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/olmicro"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-huggingface-introducing_olmicro_small_efficient_hybrid_models_built_in_the_open.yaml"
+  },
+  {
+    "id": "2026-11-30-openai-netomi_unlocks_the_agentic_web_for_the_enterprise",
+    "date": "2026-11-30",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/netomi-2026"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-openai-netomi_unlocks_the_agentic_web_for_the_enterprise.yaml"
+  },
+  {
+    "id": "2026-11-30-openai-smart_biz_it_builds_a_cyber_coach_for_small_businesses_with_dots",
+    "date": "2026-11-30",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-openai-smart_biz_it_builds_a_cyber_coach_for_small_businesses_with_dots.yaml"
+  },
+  {
     "id": "2025-02-04-deepmind-updating_the_frontier_safety_framework",
     "date": "2025-02-04",
     "title": "Updating the Frontier Safety Framework",
