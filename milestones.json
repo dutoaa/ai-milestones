@@ -3272,6 +3272,48 @@
     "source_file": "global/2026-11/2026-11-27-huggingface-taking_trainium3_to_the_track_generating_videos_with_ltx_2_5.yaml"
   },
   {
+    "id": "2026-11-28-huggingface-evaluating_agents_entirely_on_the_hub",
+    "date": "2026-11-28",
+    "title": "Evaluating agents entirely on the Hub",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-28-huggingface-evaluating_agents_entirely_on_the_hub.yaml"
+  },
+  {
+    "id": "2026-11-30-google_ai-how_agents_are_reshaping_software_engineering",
+    "date": "2026-11-30",
+    "title": "How agents are reshaping software engineering",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-google_ai-how_agents_are_reshaping_software_engineering.yaml"
+  },
+  {
     "id": "2026-11-30-google_ai-we_re_rolling_out_a_new_model_training_control_for_search_services_histo",
     "date": "2026-11-30",
     "title": "We're rolling out a new model training control for Search Services History.",
@@ -3377,6 +3419,27 @@
     "source_file": "global/2026-11/2026-11-30-huggingface-introducing_olmicro_small_efficient_hybrid_models_built_in_the_open.yaml"
   },
   {
+    "id": "2026-11-30-huggingface-state_of_open_source_on_hugging_face_fall_2026",
+    "date": "2026-11-30",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-huggingface-state_of_open_source_on_hugging_face_fall_2026.yaml"
+  },
+  {
     "id": "2026-11-30-openai-netomi_unlocks_the_agentic_web_for_the_enterprise",
     "date": "2026-11-30",
     "title": "Netomi unlocks the agentic web for the enterprise",
@@ -3396,6 +3459,27 @@
       }
     ],
     "source_file": "global/2026-11/2026-11-30-openai-netomi_unlocks_the_agentic_web_for_the_enterprise.yaml"
+  },
+  {
+    "id": "2026-11-30-openai-people_must_remain_in_control_of_the_future",
+    "date": "2026-11-30",
+    "title": "People must remain in control of the future",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+      }
+    ],
+    "source_file": "global/2026-11/2026-11-30-openai-people_must_remain_in_control_of_the_future.yaml"
   },
   {
     "id": "2026-11-30-openai-smart_biz_it_builds_a_cyber_coach_for_small_businesses_with_dots",
@@ -8793,6 +8877,783 @@
       }
     ],
     "source_file": "global/2026-01/2026-01-29-huggingface-introducing_daggr_chain_apps_programmatically_inspect_visually.yaml"
+  },
+  {
+    "id": "2026-12-01-aws_ai-aws_builds_for_more_ambitious_agents",
+    "date": "2026-12-01",
+    "title": "AWS builds for more ambitious agents",
+    "status": "completed",
+    "owner": "aws_ai",
+    "notes": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "aws_ai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "aws_ai source",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-aws_ai-aws_builds_for_more_ambitious_agents.yaml"
+  },
+  {
+    "id": "2026-12-01-aws_ai-aws_builds_new_paths_from_idea_to_app_for_developers",
+    "date": "2026-12-01",
+    "title": "AWS builds new paths from idea to app for developers",
+    "status": "completed",
+    "owner": "aws_ai",
+    "notes": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "aws_ai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "aws_ai source",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-aws_ai-aws_builds_new_paths_from_idea_to_app_for_developers.yaml"
+  },
+  {
+    "id": "2026-12-01-aws_ai-aws_is_making_a_higher_standard_of_security_possible",
+    "date": "2026-12-01",
+    "title": "AWS is making a higher standard of security possible",
+    "status": "completed",
+    "owner": "aws_ai",
+    "notes": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "aws_ai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "aws_ai source",
+        "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-aws_ai-aws_is_making_a_higher_standard_of_security_possible.yaml"
+  },
+  {
+    "id": "2026-12-01-deepmind-accurate_scientific_data_curation_and_citation_verification_with_google_",
+    "date": "2026-12-01",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-deepmind-accurate_scientific_data_curation_and_citation_verification_with_google_.yaml"
+  },
+  {
+    "id": "2026-12-01-deepmind-cellgemma_predicting_cell_responses_to_help_accelerate_cancer_research",
+    "date": "2026-12-01",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-deepmind-cellgemma_predicting_cell_responses_to_help_accelerate_cancer_research.yaml"
+  },
+  {
+    "id": "2026-12-01-huggingface-harness_engineering_through_configuration_what_vakra_taught_cuga",
+    "date": "2026-12-01",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-huggingface-harness_engineering_through_configuration_what_vakra_taught_cuga.yaml"
+  },
+  {
+    "id": "2026-12-01-huggingface-introducing_dr_tulu_2_an_open_deep_research_agent_trained_in_diverse_sim",
+    "date": "2026-12-01",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-huggingface-introducing_dr_tulu_2_an_open_deep_research_agent_trained_in_diverse_sim.yaml"
+  },
+  {
+    "id": "2026-12-01-microsoft_ai-ai_adoption_takes_a_culture_of_change_not_just_training",
+    "date": "2026-12-01",
+    "title": "AI adoption takes a culture of change, not just training",
+    "status": "completed",
+    "owner": "microsoft_ai",
+    "notes": "<p>Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/\">AI adoption takes a culture of change, not just training</a> appeared first on <a href=\"https://www.microsoft.com/en-us/microsoft-cloud/blog\">The Microsoft Cloud Blog</a>.</p>",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "microsoft_ai",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "microsoft_ai source",
+        "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-microsoft_ai-ai_adoption_takes_a_culture_of_change_not_just_training.yaml"
+  },
+  {
+    "id": "2026-12-01-openai-openai_and_aws_expand_partnership_at_re_invent",
+    "date": "2026-12-01",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-01-openai-openai_and_aws_expand_partnership_at_re_invent.yaml"
+  },
+  {
+    "id": "2026-12-02-anthropic-joint_statement_on_transition_to_post_quantum_cryptography",
+    "date": "2026-12-02",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "anthropic",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-anthropic-joint_statement_on_transition_to_post_quantum_cryptography.yaml"
+  },
+  {
+    "id": "2026-12-02-anthropic-security",
+    "date": "2026-12-02",
+    "title": "Security",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "anthropic",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/security"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-anthropic-security.yaml"
+  },
+  {
+    "id": "2026-12-02-huggingface-eva_bench_goes_multilingual_what_english_scores_don_t_tell_you",
+    "date": "2026-12-02",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-huggingface-eva_bench_goes_multilingual_what_english_scores_don_t_tell_you.yaml"
+  },
+  {
+    "id": "2026-12-02-huggingface-introducing_molmoweb_2_advancing_open_visual_web_agents_with_reinforceme",
+    "date": "2026-12-02",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-huggingface-introducing_molmoweb_2_advancing_open_visual_web_agents_with_reinforceme.yaml"
+  },
+  {
+    "id": "2026-12-02-huggingface-voice_code_bench_joins_the_open_asr_leaderboard",
+    "date": "2026-12-02",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/voice-code-bench"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-huggingface-voice_code_bench_joins_the_open_asr_leaderboard.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-bringing_dots_to_more_people_in_chatgpt",
+    "date": "2026-12-02",
+    "title": "Bringing dots to more people in ChatGPT",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-bringing_dots_to_more_people_in_chatgpt.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-how_godaddy_brings_openai_daybreak_into_everyday_security_work",
+    "date": "2026-12-02",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/godaddy"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-how_godaddy_brings_openai_daybreak_into_everyday_security_work.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-how_leave_a_nest_s_cio_caught_an_outdated_slide_with_his_dot",
+    "date": "2026-12-02",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-how_leave_a_nest_s_cio_caught_an_outdated_slide_with_his_dot.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-joint_statement_on_transition_to_post_quantum_cryptography",
+    "date": "2026-12-02",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-joint_statement_on_transition_to_post_quantum_cryptography.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-momentic_builds_software_tests_that_adapt_as_products_change",
+    "date": "2026-12-02",
+    "title": "Momentic builds software tests that adapt as products change",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "openai",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/momentic"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-momentic_builds_software_tests_that_adapt_as_products_change.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-openai_and_salesforce_expand_partnership_to_bring_salesforce_workflows_t",
+    "date": "2026-12-02",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-openai_and_salesforce_expand_partnership_to_bring_salesforce_workflows_t.yaml"
+  },
+  {
+    "id": "2026-12-02-openai-the_demand_for_frontier_intelligence",
+    "date": "2026-12-02",
+    "title": "The demand for frontier intelligence",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-02-openai-the_demand_for_frontier_intelligence.yaml"
+  },
+  {
+    "id": "2026-12-03-google_ai-3_gemini_holiday_trends_and_prompts_to_try",
+    "date": "2026-12-03",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-google_ai-3_gemini_holiday_trends_and_prompts_to_try.yaml"
+  },
+  {
+    "id": "2026-12-03-google_ai-introducing_mid_conversation_instructions_in_the_gemini_api",
+    "date": "2026-12-03",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Mid-conversation instruction and tool changes preview",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-google_ai-introducing_mid_conversation_instructions_in_the_gemini_api.yaml"
+  },
+  {
+    "id": "2026-12-03-google_ai-the_latest_ai_news_we_announced_in_november_2026",
+    "date": "2026-12-03",
+    "title": "The latest AI news we announced in November 2026",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "google_ai",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-google_ai-the_latest_ai_news_we_announced_in_november_2026.yaml"
+  },
+  {
+    "id": "2026-12-03-huggingface-molmo_3_bringing_3d_understanding_and_grounding_to_an_open_vision_langua",
+    "date": "2026-12-03",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/molmo3"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-huggingface-molmo_3_bringing_3d_understanding_and_grounding_to_an_open_vision_langua.yaml"
+  },
+  {
+    "id": "2026-12-03-huggingface-visionpsy2_pushing_the_sub_1b_frontier_for_on_device_vlms",
+    "date": "2026-12-03",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-huggingface-visionpsy2_pushing_the_sub_1b_frontier_for_on_device_vlms.yaml"
+  },
+  {
+    "id": "2026-12-03-microsoft_ai-how_do_you_scale_employee_built_ai_agents_across_the_business_lessons_fr",
+    "date": "2026-12-03",
+    "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+    "status": "completed",
+    "owner": "microsoft_ai",
+    "notes": "<p>Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/\">How do you scale employee-built AI agents across the business? Lessons from BDO USA</a> appeared first on <a href=\"https://www.microsoft.com/en-us/microsoft-cloud/blog\">The Microsoft Cloud Blog</a>.</p>",
+    "category": "Model",
+    "tags": [
+      "global",
+      "microsoft_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "microsoft_ai source",
+        "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-microsoft_ai-how_do_you_scale_employee_built_ai_agents_across_the_business_lessons_fr.yaml"
+  },
+  {
+    "id": "2026-12-03-openai-how_we_measure_alignment",
+    "date": "2026-12-03",
+    "title": "How we measure alignment",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/how-we-measure-alignment"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-openai-how_we_measure_alignment.yaml"
+  },
+  {
+    "id": "2026-12-03-openai-intuit_and_openai_build_nightfalcon_to_secure_complex_workflows",
+    "date": "2026-12-03",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/intuit"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-openai-intuit_and_openai_build_nightfalcon_to_secure_complex_workflows.yaml"
+  },
+  {
+    "id": "2026-12-03-openai-pillsbury_is_rethinking_access_to_its_collective_legal_knowledge",
+    "date": "2026-12-03",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/pillsbury"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-03-openai-pillsbury_is_rethinking_access_to_its_collective_legal_knowledge.yaml"
+  },
+  {
+    "id": "2026-12-04-huggingface-ash_a_leading_physical_ai_model_built_for_the_edge",
+    "date": "2026-12-04",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "huggingface",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-04-huggingface-ash_a_leading_physical_ai_model_built_for_the_edge.yaml"
+  },
+  {
+    "id": "2026-12-04-huggingface-welcome_qwen_4_cutting_edge_intelligence_on_device",
+    "date": "2026-12-04",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/qwen4"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-04-huggingface-welcome_qwen_4_cutting_edge_intelligence_on_device.yaml"
+  },
+  {
+    "id": "2026-12-04-openai-expanding_ai_access_for_california_s_public_servants",
+    "date": "2026-12-04",
+    "title": "Expanding AI access for California’s public servants",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/expanding-ai-access-california-government"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-04-openai-expanding_ai_access_for_california_s_public_servants.yaml"
+  },
+  {
+    "id": "2026-12-04-openai-sierra_completes_3_months_of_work_in_2_days_with_codex",
+    "date": "2026-12-04",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-04-openai-sierra_completes_3_months_of_work_in_2_days_with_codex.yaml"
+  },
+  {
+    "id": "2026-12-05-anthropic-joint_statement_from_anthropic_and_openai_on_recent_advances_in_cryptogr",
+    "date": "2026-12-05",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "anthropic",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-05-anthropic-joint_statement_from_anthropic_and_openai_on_recent_advances_in_cryptogr.yaml"
+  },
+  {
+    "id": "2026-12-05-openai-joint_statement_from_openai_and_anthropic_on_recent_advances_in_cryptogr",
+    "date": "2026-12-05",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-05-openai-joint_statement_from_openai_and_anthropic_on_recent_advances_in_cryptogr.yaml"
+  },
+  {
+    "id": "2026-12-07-huggingface-harness_adapters_for_all_now",
+    "date": "2026-12-07",
+    "title": "Harness Adapters for All, Now!",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-07-huggingface-harness_adapters_for_all_now.yaml"
   },
   {
     "id": "2025-09-10-huggingface-fine_tune_any_llm_from_the_hugging_face_hub_with_together_ai",
@@ -18014,6 +18875,27 @@
     "source_file": "global/2026-06/2026-06-08-aws_ai-aws_weekly_roundup_byom_for_amazon_rds_for_sql_server_aws_iot_device_sdk.yaml"
   },
   {
+    "id": "2026-06-08-deepmind-measuring_the_impact_of_learning_with_ai_in_sierra_leone_and_beyond",
+    "date": "2026-06-08",
+    "title": "Measuring the impact of learning with AI in Sierra Leone and beyond",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "Results from a randomized controlled trial show the potential of Gemini’s Guided Learning feature to boost engagement and accelerate learning.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "deepmind",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/"
+      }
+    ],
+    "source_file": "global/2026-06/2026-06-08-deepmind-measuring_the_impact_of_learning_with_ai_in_sierra_leone_and_beyond.yaml"
+  },
+  {
     "id": "2026-06-08-huggingface-the_open_source_community_is_backing_openenv_for_agentic_rl",
     "date": "2026-06-08",
     "title": "The Open Source Community is backing OpenEnv for Agentic RL",
@@ -18873,6 +19755,27 @@
       }
     ],
     "source_file": "global/2026-06/2026-06-15-google_ai-we_re_strengthening_our_presence_in_alabama_through_new_investments_and_.yaml"
+  },
+  {
+    "id": "2026-06-16-deepmind-securing_the_future_of_ai_agents",
+    "date": "2026-06-16",
+    "title": "Securing the future of AI agents",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/"
+      }
+    ],
+    "source_file": "global/2026-06/2026-06-16-deepmind-securing_the_future_of_ai_agents.yaml"
   },
   {
     "id": "2026-06-16-deepmind-unlocking_uk_house_building_with_ai_accelerated_planning",

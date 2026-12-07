@@ -1,6 +1,42 @@
 {
   "archives": [
     {
+      "filename": "milestones-2026-12-07.json",
+      "date": "2026-12-07",
+      "milestone_count": 1259,
+      "archived_at": "2026-12-07T19:05:39.481015"
+    },
+    {
+      "filename": "milestones-2026-12-06.json",
+      "date": "2026-12-06",
+      "milestone_count": 1257,
+      "archived_at": "2026-12-06T15:34:57.681775"
+    },
+    {
+      "filename": "milestones-2026-12-05.json",
+      "date": "2026-12-05",
+      "milestone_count": 1253,
+      "archived_at": "2026-12-05T15:32:22.797744"
+    },
+    {
+      "filename": "milestones-2026-12-04.json",
+      "date": "2026-12-04",
+      "milestone_count": 1243,
+      "archived_at": "2026-12-04T14:43:20.133086"
+    },
+    {
+      "filename": "milestones-2026-12-03.json",
+      "date": "2026-12-03",
+      "milestone_count": 1230,
+      "archived_at": "2026-12-03T07:00:28.541524"
+    },
+    {
+      "filename": "milestones-2026-12-02.json",
+      "date": "2026-12-02",
+      "milestone_count": 1217,
+      "archived_at": "2026-12-02T02:05:02.140174"
+    },
+    {
       "filename": "milestones-2026-11-30.json",
       "date": "2026-11-30",
       "milestone_count": 1210,
