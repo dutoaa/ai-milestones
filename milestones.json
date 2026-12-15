@@ -9635,6 +9635,27 @@
     "source_file": "global/2026-12/2026-12-05-openai-joint_statement_from_openai_and_anthropic_on_recent_advances_in_cryptogr.yaml"
   },
   {
+    "id": "2026-12-07-google_ai-join_google_and_kaggle_s_new_ai_evaluation_intensive",
+    "date": "2026-12-07",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Abstract intersecting boxes",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "google_ai",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-07-google_ai-join_google_and_kaggle_s_new_ai_evaluation_intensive.yaml"
+  },
+  {
     "id": "2026-12-07-huggingface-harness_adapters_for_all_now",
     "date": "2026-12-07",
     "title": "Harness Adapters for All, Now!",
@@ -9654,6 +9675,888 @@
       }
     ],
     "source_file": "global/2026-12/2026-12-07-huggingface-harness_adapters_for_all_now.yaml"
+  },
+  {
+    "id": "2026-12-08-deepmind-nano_banana_3_brings_precise_creative_control_to_your_images",
+    "date": "2026-12-08",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-deepmind-nano_banana_3_brings_precise_creative_control_to_your_images.yaml"
+  },
+  {
+    "id": "2026-12-08-google_ai-create_and_edit_images_in_search_with_nano_banana_3_our_best_image_model",
+    "date": "2026-12-08",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-google_ai-create_and_edit_images_in_search_with_nano_banana_3_our_best_image_model.yaml"
+  },
+  {
+    "id": "2026-12-08-google_ai-see_what_worked_in_2026_before_you_plan_2027_with_ask_advisor_in_google_",
+    "date": "2026-12-08",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-google_ai-see_what_worked_in_2026_before_you_plan_2027_with_ask_advisor_in_google_.yaml"
+  },
+  {
+    "id": "2026-12-08-huggingface-post_quantum_ssh_on_the_hub",
+    "date": "2026-12-08",
+    "title": "Post-quantum SSH on the Hub",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ssh-post-quantum"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-huggingface-post_quantum_ssh_on_the_hub.yaml"
+  },
+  {
+    "id": "2026-12-08-huggingface-specter3_embeddings_for_scientific_search_and_patent_retrieval",
+    "date": "2026-12-08",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/specter3"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-huggingface-specter3_embeddings_for_scientific_search_and_patent_retrieval.yaml"
+  },
+  {
+    "id": "2026-12-08-openai-millennium_expands_access_to_openai_models_and_expertise",
+    "date": "2026-12-08",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/millennium-expands-openai-access"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-openai-millennium_expands_access_to_openai_models_and_expertise.yaml"
+  },
+  {
+    "id": "2026-12-08-openai-perplexity_builds_and_secures_ai_search_with_codex_and_daybreak",
+    "date": "2026-12-08",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-openai-perplexity_builds_and_secures_ai_search_with_codex_and_daybreak.yaml"
+  },
+  {
+    "id": "2026-12-08-openai-scaling_a_coordinated_response_to_critical_vulnerabilities",
+    "date": "2026-12-08",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "category": "Incident",
+    "tags": [
+      "global",
+      "openai",
+      "incident"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/vulnerability-response-with-ai"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-08-openai-scaling_a_coordinated_response_to_critical_vulnerabilities.yaml"
+  },
+  {
+    "id": "2026-12-09-google_ai-we_re_co_designing_an_ai_research_assistant_for_policymakers",
+    "date": "2026-12-09",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "google_ai",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-google_ai-we_re_co_designing_an_ai_research_assistant_for_policymakers.yaml"
+  },
+  {
+    "id": "2026-12-09-huggingface-agents_that_wake_up_how_cuga_listens_acts_and_reports_back",
+    "date": "2026-12-09",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "huggingface",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-huggingface-agents_that_wake_up_how_cuga_listens_acts_and_reports_back.yaml"
+  },
+  {
+    "id": "2026-12-09-huggingface-can_your_agent_s_memory_find_the_answer_introducing_recall_eval",
+    "date": "2026-12-09",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/recall-eval"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-huggingface-can_your_agent_s_memory_find_the_answer_introducing_recall_eval.yaml"
+  },
+  {
+    "id": "2026-12-09-huggingface-what_you_can_build_in_24_hours_with_small_language_models_on_a_lenovo_th",
+    "date": "2026-12-09",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-huggingface-what_you_can_build_in_24_hours_with_small_language_models_on_a_lenovo_th.yaml"
+  },
+  {
+    "id": "2026-12-09-openai-how_mazda_and_openai_are_rethinking_automotive_design_with_astra",
+    "date": "2026-12-09",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-openai-how_mazda_and_openai_are_rethinking_automotive_design_with_astra.yaml"
+  },
+  {
+    "id": "2026-12-09-openai-openai_and_moonshot_partner_to_introduce_earlier_interventions_to_help_p",
+    "date": "2026-12-09",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-09-openai-openai_and_moonshot_partner_to_introduce_earlier_interventions_to_help_p.yaml"
+  },
+  {
+    "id": "2026-12-10-deepmind-accurate_robust_transcription_for_real_world_audio",
+    "date": "2026-12-10",
+    "title": "Accurate, robust transcription for real-world audio",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-deepmind-accurate_robust_transcription_for_real_world_audio.yaml"
+  },
+  {
+    "id": "2026-12-10-deepmind-alphafold_kinome_mapping_the_internal_wiring_of_the_cell",
+    "date": "2026-12-10",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-deepmind-alphafold_kinome_mapping_the_internal_wiring_of_the_cell.yaml"
+  },
+  {
+    "id": "2026-12-10-google_ai-new_updates_to_synthid_detector",
+    "date": "2026-12-10",
+    "title": "New updates to SynthID Detector",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\" />Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-google_ai-new_updates_to_synthid_detector.yaml"
+  },
+  {
+    "id": "2026-12-10-google_ai-our_work_with_the_farm_bureau_to_support_u_s_farmers",
+    "date": "2026-12-10",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "A barn in a grass field",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-google_ai-our_work_with_the_farm_bureau_to_support_u_s_farmers.yaml"
+  },
+  {
+    "id": "2026-12-10-google_ai-playground_is_expanding_to_more_countries_and_languages_around_the_world",
+    "date": "2026-12-10",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\" />Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-google_ai-playground_is_expanding_to_more_countries_and_languages_around_the_world.yaml"
+  },
+  {
+    "id": "2026-12-10-google_ai-search_live_adds_new_visual_responses_for_your_voice_conversations",
+    "date": "2026-12-10",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\" />Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-google_ai-search_live_adds_new_visual_responses_for_your_voice_conversations.yaml"
+  },
+  {
+    "id": "2026-12-10-huggingface-accelerating_color_s_beta_development_with_open_models",
+    "date": "2026-12-10",
+    "title": "Accelerating Color’s beta development with open models",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/color-speech"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-huggingface-accelerating_color_s_beta_development_with_open_models.yaml"
+  },
+  {
+    "id": "2026-12-10-huggingface-open_standardized_reporting_for_the_eu_ai_office_s_harmful_manipulation_",
+    "date": "2026-12-10",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "huggingface",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-huggingface-open_standardized_reporting_for_the_eu_ai_office_s_harmful_manipulation_.yaml"
+  },
+  {
+    "id": "2026-12-10-huggingface-qvac_transcribepsy2_more_accurate_multilingual_speech_recognition_from_p",
+    "date": "2026-12-10",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-huggingface-qvac_transcribepsy2_more_accurate_multilingual_speech_recognition_from_p.yaml"
+  },
+  {
+    "id": "2026-12-10-huggingface-the_open_data_behind_nemotron_models",
+    "date": "2026-12-10",
+    "title": "The Open Data Behind Nemotron Models",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "huggingface",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-huggingface-the_open_data_behind_nemotron_models.yaml"
+  },
+  {
+    "id": "2026-12-10-huggingface-training_the_next_olmo_with_google_cloud_tpus",
+    "date": "2026-12-10",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-huggingface-training_the_next_olmo_with_google_cloud_tpus.yaml"
+  },
+  {
+    "id": "2026-12-10-openai-additional_privacy_information_for_australian_users",
+    "date": "2026-12-10",
+    "title": "Additional privacy information for Australian users",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/policies/au-privacy-information"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-openai-additional_privacy_information_for_australian_users.yaml"
+  },
+  {
+    "id": "2026-12-10-openai-honoring_human_rights_defenders",
+    "date": "2026-12-10",
+    "title": "Honoring human rights defenders",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/honoring-human-rights-defenders"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-openai-honoring_human_rights_defenders.yaml"
+  },
+  {
+    "id": "2026-12-10-openai-investing_in_san_francisco",
+    "date": "2026-12-10",
+    "title": "Investing in San Francisco",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-openai-investing_in_san_francisco.yaml"
+  },
+  {
+    "id": "2026-12-10-openai-reconstructing_molecular_structures_with_ai",
+    "date": "2026-12-10",
+    "title": "Reconstructing molecular structures with AI",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-10-openai-reconstructing_molecular_structures_with_ai.yaml"
+  },
+  {
+    "id": "2026-12-11-deepmind-easing_power_grid_congestion",
+    "date": "2026-12-11",
+    "title": "Easing power grid congestion",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-11-deepmind-easing_power_grid_congestion.yaml"
+  },
+  {
+    "id": "2026-12-11-huggingface-petabyte_scale_streaming_copy_from_amazon_s3_to_hugging_face_buckets",
+    "date": "2026-12-11",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/hf-s3ream"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-11-huggingface-petabyte_scale_streaming_copy_from_amazon_s3_to_hugging_face_buckets.yaml"
+  },
+  {
+    "id": "2026-12-11-huggingface-swarms_solos_messageboards_and_artifactory_when_does_it_help_to_let_a_sw",
+    "date": "2026-12-11",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/training-swarms-part-2"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-11-huggingface-swarms_solos_messageboards_and_artifactory_when_does_it_help_to_let_a_sw.yaml"
+  },
+  {
+    "id": "2026-12-11-openai-how_mozilla_used_gpt_6_cyber_to_find_146_firefox_bugs",
+    "date": "2026-12-11",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-11-openai-how_mozilla_used_gpt_6_cyber_to_find_146_firefox_bugs.yaml"
+  },
+  {
+    "id": "2026-12-11-openai-introducing_gpt_6_3_astra",
+    "date": "2026-12-11",
+    "title": "Introducing GPT‑6.3 Astra",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-11-openai-introducing_gpt_6_3_astra.yaml"
+  },
+  {
+    "id": "2026-12-14-huggingface-programmatic_inference_compiling_requests_into_self_verifying_programs",
+    "date": "2026-12-14",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "huggingface",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-huggingface-programmatic_inference_compiling_requests_into_self_verifying_programs.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-at_coderabbit_a_designer_turns_ideas_into_software_with_codex",
+    "date": "2026-12-14",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-at_coderabbit_a_designer_turns_ideas_into_software_with_codex.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-how_teams_across_mixi_build_software_with_codex",
+    "date": "2026-12-14",
+    "title": "How teams across MIXI build software with Codex",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/mixi-codex"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-how_teams_across_mixi_build_software_with_codex.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-is_insurance_the_answer",
+    "date": "2026-12-14",
+    "title": "Is insurance the answer?",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/is-insurance-the-answer"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-is_insurance_the_answer.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-meet_skydive",
+    "date": "2026-12-14",
+    "title": "Meet Skydive",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/meet-skydive"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-meet_skydive.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-ollive_ai_keeps_agents_in_check_with_the_decisions_api_and_codex",
+    "date": "2026-12-14",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-ollive_ai_keeps_agents_in_check_with_the_decisions_api_and_codex.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-openai_and_norad_bring_more_holiday_magic_to_norad_tracks_santa",
+    "date": "2026-12-14",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/norad-tracks-santa-2026"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-openai_and_norad_bring_more_holiday_magic_to_norad_tracks_santa.yaml"
+  },
+  {
+    "id": "2026-12-14-openai-preserving_human_understanding_in_the_age_of_superintelligence",
+    "date": "2026-12-14",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/preserving-human-understanding"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-14-openai-preserving_human_understanding_in_the_age_of_superintelligence.yaml"
   },
   {
     "id": "2025-09-10-huggingface-fine_tune_any_llm_from_the_hugging_face_hub_with_together_ai",
