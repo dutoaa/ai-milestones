@@ -5687,6 +5687,153 @@
     "source_file": "global/2026-12/2026-12-18-openai-staying_in_the_loop_measuring_human_oversight_of_agent_mediated_ai_resea.yaml"
   },
   {
+    "id": "2026-12-21-anthropic-announcements",
+    "date": "2026-12-21",
+    "title": "Announcements",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "anthropic",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/announcements"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-anthropic-announcements.yaml"
+  },
+  {
+    "id": "2026-12-21-anthropic-piloting_a_speed_limit_on_ai_self_improvement",
+    "date": "2026-12-21",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "anthropic",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-anthropic-piloting_a_speed_limit_on_ai_self_improvement.yaml"
+  },
+  {
+    "id": "2026-12-21-anthropic-policy",
+    "date": "2026-12-21",
+    "title": "Policy",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "anthropic",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/policy"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-anthropic-policy.yaml"
+  },
+  {
+    "id": "2026-12-21-anthropic-updating_claude_s_constitution_we_ve_updated_claude_s_constitution_which",
+    "date": "2026-12-21",
+    "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "status": "completed",
+    "owner": "anthropic",
+    "notes": "See source link.",
+    "category": "Hardware/Infra",
+    "tags": [
+      "global",
+      "anthropic",
+      "hardware_infra"
+    ],
+    "links": [
+      {
+        "title": "anthropic source",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-anthropic-updating_claude_s_constitution_we_ve_updated_claude_s_constitution_which.yaml"
+  },
+  {
+    "id": "2026-12-21-google_ai-70_of_our_most_helpful_tips_and_prompts_of_2026",
+    "date": "2026-12-21",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-google_ai-70_of_our_most_helpful_tips_and_prompts_of_2026.yaml"
+  },
+  {
+    "id": "2026-12-21-huggingface-from_prompt_to_action_agentic_control_of_microduck_in_isaac_sim_and_jets",
+    "date": "2026-12-21",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Policy",
+    "tags": [
+      "global",
+      "huggingface",
+      "policy"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-huggingface-from_prompt_to_action_agentic_control_of_microduck_in_isaac_sim_and_jets.yaml"
+  },
+  {
+    "id": "2026-12-21-huggingface-up_to_4_5x_faster_lfm3_on_laptops_and_phones_with_dflash2_drafters",
+    "date": "2026-12-21",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "status": "completed",
+    "owner": "huggingface",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "huggingface",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "huggingface source",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-huggingface-up_to_4_5x_faster_lfm3_on_laptops_and_phones_with_dflash2_drafters.yaml"
+  },
+  {
     "id": "2026-12-21-openai-gpt_ada_helps_physicists_make_progress_on_decades_old_problems",
     "date": "2026-12-21",
     "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -5706,6 +5853,48 @@
       }
     ],
     "source_file": "global/2026-12/2026-12-21-openai-gpt_ada_helps_physicists_make_progress_on_decades_old_problems.yaml"
+  },
+  {
+    "id": "2026-12-21-openai-hebbia_gets_the_right_answer_in_40_fewer_steps_with_gpt_6_3",
+    "date": "2026-12-21",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-openai-hebbia_gets_the_right_answer_in_40_fewer_steps_with_gpt_6_3.yaml"
+  },
+  {
+    "id": "2026-12-21-openai-introducing_gpt_6_2_cyber_and_cyber_critical_models_in_daybreak",
+    "date": "2026-12-21",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "category": "Model",
+    "tags": [
+      "global",
+      "openai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-21-openai-introducing_gpt_6_2_cyber_and_cyber_critical_models_in_daybreak.yaml"
   },
   {
     "id": "2026-12-21-openai-introducing_openai_voyager",
@@ -5748,6 +5937,174 @@
       }
     ],
     "source_file": "global/2026-12/2026-12-21-openai-the_next_generation_of_game_development.yaml"
+  },
+  {
+    "id": "2026-12-22-deepmind-bringing_real_time_security_oversight_to_ai_agents",
+    "date": "2026-12-22",
+    "title": "Bringing real-time security oversight to AI agents",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-22-deepmind-bringing_real_time_security_oversight_to_ai_agents.yaml"
+  },
+  {
+    "id": "2026-12-22-openai-an_update_on_openai_s_approach_to_safety_cases",
+    "date": "2026-12-22",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "category": "Evaluation",
+    "tags": [
+      "global",
+      "openai",
+      "evaluation"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-22-openai-an_update_on_openai_s_approach_to_safety_cases.yaml"
+  },
+  {
+    "id": "2026-12-22-openai-opening_an_openai_office_in_canada",
+    "date": "2026-12-22",
+    "title": "Opening an OpenAI Office in Canada",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-22-openai-opening_an_openai_office_in_canada.yaml"
+  },
+  {
+    "id": "2026-12-22-openai-the_new_chatgpt_for_financial_services_gets_smarter_with_gpt_6_3_astra",
+    "date": "2026-12-22",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-22-openai-the_new_chatgpt_for_financial_services_gets_smarter_with_gpt_6_3_astra.yaml"
+  },
+  {
+    "id": "2026-12-23-openai-a_sonnet_for_another_machine",
+    "date": "2026-12-23",
+    "title": "A Sonnet for Another Machine",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-23-openai-a_sonnet_for_another_machine.yaml"
+  },
+  {
+    "id": "2026-12-23-openai-animating_worlds",
+    "date": "2026-12-23",
+    "title": "Animating worlds",
+    "status": "completed",
+    "owner": "openai",
+    "notes": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "openai",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "openai source",
+        "url": "https://openai.com/index/animating-worlds"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-23-openai-animating_worlds.yaml"
+  },
+  {
+    "id": "2026-12-27-deepmind-dedicated_cryptanalysis_safeguards_for_gemini",
+    "date": "2026-12-27",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "status": "completed",
+    "owner": "deepmind",
+    "notes": "See source link.",
+    "category": "Industry",
+    "tags": [
+      "global",
+      "deepmind",
+      "industry"
+    ],
+    "links": [
+      {
+        "title": "deepmind source",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-27-deepmind-dedicated_cryptanalysis_safeguards_for_gemini.yaml"
+  },
+  {
+    "id": "2026-12-28-google_ai-6_ways_to_stick_to_your_2027_resolutions_with_search",
+    "date": "2026-12-28",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "status": "completed",
+    "owner": "google_ai",
+    "notes": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "category": "Model",
+    "tags": [
+      "global",
+      "google_ai",
+      "model"
+    ],
+    "links": [
+      {
+        "title": "google_ai source",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      }
+    ],
+    "source_file": "global/2026-12/2026-12-28-google_ai-6_ways_to_stick_to_your_2027_resolutions_with_search.yaml"
   },
   {
     "id": "2026-10-01-anthropic-oct_1_2026_announcements_barclays_scales_claude_to_upgrade_operations_an",
